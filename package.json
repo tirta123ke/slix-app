@@ -1,5 +1,9 @@
 {
   "name": "sflix-app",
   "version": "1.0.0",
+  "description": "Aplikasi Sflix untuk TV",
+  "appName": "SFlix",
+  "packageType": "app",
+  "websiteURL": "https://sflix.mobi",
   "main": "index.html"
 }
