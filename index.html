@@ -1,34 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="UTF-8">
-  <title>SFlix</title>
-  <script>
-    // Mendaftarkan tombol Back di remote Samsung Tizen
-    document.addEventListener('keydown', function(e) {
-      switch(e.keyCode) {
-        case 10009: // Tombol Return / Back di remote Samsung
-          window.history.back();
-          break;
-        case 13: // Tombol OK / Enter
-          console.log('Tombol Enter ditekan');
-          break;
-        case 37: // Kiri
-        case 38: // Atas
-        case 39: // Kanan
-        case 40: // Bawah
-          // Logika pindah fokus elemen di halaman
-          break;
-      }
-    });
-
-    // Membuka SFlix di dalam iframe agar script tombol Back tetap aktif
-    window.onload = function() {
-      document.getElementById('sflix-frame').src = "https://sflix.mobi";
-    };
-  </script>
-</head>
-<body style="margin:0; padding:0; background-color:#000; overflow:hidden;">
-  <iframe id="sflix-frame" style="width:100vw; height:100vh; border:none;"></iframe>
-</body>
-</html>
+<script>
+  window.location.replace("https://sflix.mobi");
+</script>
